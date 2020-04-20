@@ -61,4 +61,30 @@ Data penjualan kita peroleh dari variabel Units untuk setiap item yang terjual. 
 ![capture_20200420033423](https://user-images.githubusercontent.com/55968737/79742563-d9a02a80-82b7-11ea-85e4-5982a8997358.png)
 
 Tahapan Visualisasi
-Jika format data sudah sesuai maka selanjutnya adalah memvisualkan data menggunakan Google Charts. Pertama, pastikan kode pada file controllers/Visin.php adalah seperti berikut:
+Jika format data sudah sesuai maka selanjutnya adalah memvisualkan data seperti : 
+
+1. data penjualan berdasarkan region
+2. data penjualan oleh sales
+3. data penjualan berdasarkan produk
+4. data penjualan berdasarkan bulan di tahun tertentu
+
+menggunakan Google Charts. Pertama, pastikan kode pada file controllers/Visin.php adalah seperti berikut:
+
+![capture_20200420115047](https://user-images.githubusercontent.com/55968737/79748759-cd6d9a80-82c2-11ea-8f4f-0e56c2ef7071.png)
+![capture_20200420115103](https://user-images.githubusercontent.com/55968737/79748762-cfcff480-82c2-11ea-8dc1-e5e647136a82.png)
+![capture_20200420115117](https://user-images.githubusercontent.com/55968737/79748765-d2324e80-82c2-11ea-8970-04c3c5d551dc.png)
+![capture_20200420115132](https://user-images.githubusercontent.com/55968737/79748768-d2cae500-82c2-11ea-8b98-f876fc2f467c.png)
+![capture_20200420115147](https://user-images.githubusercontent.com/55968737/79748772-d3fc1200-82c2-11ea-9c87-bec357b573ee.png)
+![capture_20200420115202](https://user-images.githubusercontent.com/55968737/79748775-d52d3f00-82c2-11ea-876a-f2613d2d2609.png)
+![capture_20200420115216](https://user-images.githubusercontent.com/55968737/79748777-d65e6c00-82c2-11ea-812c-7257711e1710.png)
+![capture_20200420115229](https://user-images.githubusercontent.com/55968737/79748778-d78f9900-82c2-11ea-9797-f43ce03de105.png)
+
+• Selanjutnya Update Juga File Views/Visin.php
+![capture_20200420120144](https://user-images.githubusercontent.com/55968737/79749508-31dd2980-82c4-11ea-9bec-4d333df9e027.png)
+![capture_20200420120201](https://user-images.githubusercontent.com/55968737/79749518-34d81a00-82c4-11ea-90b4-9d719568c175.png)
+![capture_20200420120217](https://user-images.githubusercontent.com/55968737/79749524-36094700-82c4-11ea-8b5e-a04dd6e6b7bb.png)
+![capture_20200420120232](https://user-images.githubusercontent.com/55968737/79749529-37d30a80-82c4-11ea-9676-1163bf80a309.png)
+![capture_20200420120245](https://user-images.githubusercontent.com/55968737/79749530-39043780-82c4-11ea-9a7a-71270e8fdb90.png)
+
+Tampilan Yang dihasilkan dari program di atas sbb : 
+![capture_20200420024532](https://user-images.githubusercontent.com/55968737/79749836-bb8cf700-82c4-11ea-969a-3dab2e75de9b.png)
