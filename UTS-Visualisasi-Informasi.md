@@ -21,7 +21,7 @@ Codeigniter merupakan perangkat lunak dengan sumber daya terbuka (open source) y
 
 ![capture_20200420031116](https://user-images.githubusercontent.com/55968737/79740549-b627b080-82b4-11ea-91dc-c0ae7ecc4355.png)
 
-# 2. Instalasi Ukit
+# 2. Instalasi Uikit
 Uikit merupakan framework User Interface (UI) yang akan kita gunakan untuk membuat elemen-elemen desain seperti card dan layout. Uikit menyediakan file CSS dan Javascript yang dapat kita integrasikan pada project Codeigniter. Berikut ini adalah langkah untuk mengintegrasikan Uikit kedalam Codeigniter:
 
 • Unduh Uikit dari web resmi. Versi yang kita gunakan adalah Uikit Versi 3.
@@ -88,3 +88,8 @@ menggunakan Google Charts. Pertama, pastikan kode pada file controllers/Visin.ph
 
 Tampilan Yang dihasilkan dari program di atas sbb : 
 ![capture_20200420024532](https://user-images.githubusercontent.com/55968737/79749836-bb8cf700-82c4-11ea-969a-3dab2e75de9b.png)
+
+
+# Membuat Problem Statement Tambahan
+1. OrderDate Berdasarkan Region 
+#Visualisasi
