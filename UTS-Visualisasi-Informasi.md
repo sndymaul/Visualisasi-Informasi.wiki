@@ -91,5 +91,5 @@ Tampilan Yang dihasilkan dari program di atas sbb :
 
 
 # Membuat Problem Statement Tambahan
-1. OrderDate Berdasarkan Region 
-#Visualisasi
+1. Total Penjualan UnitCost
+# Visualisasi
