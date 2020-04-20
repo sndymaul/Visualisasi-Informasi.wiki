@@ -91,5 +91,21 @@ Tampilan Yang dihasilkan dari program di atas sbb :
 
 
 # Membuat Problem Statement Tambahan
-1. Total Penjualan UnitCost
+1. UnitCost Berdasarkan Region
 # Visualisasi
+
+•  Update file controllers/Visin.php, untuk membuat fungsinya:
+![1](https://user-images.githubusercontent.com/55968737/79755848-98674500-82ce-11ea-8538-720e10369f46.PNG)
+
+•  Selanjutnya,Lakukan pemanggilan fungsi di function index()
+![222](https://user-images.githubusercontent.com/55968737/79756001-d6646900-82ce-11ea-8548-8b591b25e9d1.PNG)
+
+• Melakukan penambahan file controllers/visin.php, untuk menampilkan Chart yang di inginkan:
+![333](https://user-images.githubusercontent.com/55968737/79756145-06ac0780-82cf-11ea-943e-998a3bad99d2.PNG)
+![4444](https://user-images.githubusercontent.com/55968737/79756211-27745d00-82cf-11ea-8dac-f0e074f472d7.PNG)
+
+• Membuat tampilan html pada body dan memanggil id nya
+![hhhh](https://user-images.githubusercontent.com/55968737/79756338-5559a180-82cf-11ea-917a-ffc227023440.PNG)
+
+Tampilan yg di hasilkan program di atas sbb :
+![finish](https://user-images.githubusercontent.com/55968737/79756488-8934c700-82cf-11ea-9ce5-d59dabbf8c0c.PNG)
